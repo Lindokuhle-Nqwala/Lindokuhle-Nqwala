@@ -13,6 +13,9 @@ Right now I'm focused on data analysis with SQL and Python. Longer term I want t
 **[COVID-19 Data Exploration](https://github.com/Lindokuhle-Nqwala/sql-covid-data-exploration)** (SQL Server)
 Global COVID data for 2020-2021 with a focus on South Africa. Working through a well-known tutorial, I found two calculation errors: continent death totals were taken from a single country (Europe came out 87% too low), and vaccination rates went above 100% because the column counts doses, not people. The repo has the corrected queries plus five extra analyses.
 
+**[World Layoffs Data Cleaning](https://github.com/Lindokuhle-Nqwala/world-layoffs-sql-cleaning)** (SQL Server)
+Imports and cleans a Kaggle dataset of company layoffs. I moved Alex the Analyst's MySQL tutorial over to SQL Server, which meant importing the CSV as text and converting the types myself, then removing duplicates, standardising industries and countries, and dropping rows with no layoff data.
+
 **[Time Tracking Interface](https://github.com/Lindokuhle-Nqwala/time-tracking-interface)** (Python, Flask, SQLite, Jira and Tempo APIs)
 My internship capstone. It fits logged hours into the free parts of a working day and sends them to Jira or Tempo. 78 automated tests run against a fake Jira server on every push.
 
