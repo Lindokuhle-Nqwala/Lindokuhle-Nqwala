@@ -42,6 +42,7 @@ Learning: pandas, statistics in Python
 - PGCE, FET Teaching, MANCOSA (2024)
 - Occupational Certificate: Software Developer (NQF 5), Silvertree Education (in progress, May 2027)
 - Scrimba: [SQL](https://scrimba.com/u439da3e:certs;cert2ffentAFNg96EL51aADx2sRnmA2vTHJST9kogkDeEvQWmY), [Python](https://scrimba.com/u439da3e:certs;cert2JbLs3qgBUXG6QzW1rpBfoEVLJ7aixQKXiiEXK), [JavaScript](https://scrimba.com/u439da3e:certs;cert24zAwPPowUz9riEUsVVuEdgV1UpJsCvjZfW7E), [HTML and CSS](https://scrimba.com/learn-html-and-css-c0p;cert24zAwPPowUz9riEUsVVuEdeziMXmhUATYS78U) (2026)
+- Analyst Builder: Excel for Data Analytics, Advanced Excel for Automation (2026)
 - Creatio: Service (Advanced), Creatio.ai (Basic), Sales User and Marketing User (Basic) (2026)
 - Project Management Foundations, UCT / GetSmarter (2021)
 
