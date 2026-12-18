@@ -13,6 +13,9 @@ Right now I'm focused on data analysis with SQL and Python. Longer term I want t
 **[COVID-19 Data Exploration](https://github.com/Lindokuhle-Nqwala/sql-covid-data-exploration)** (SQL Server)
 Global COVID data for 2020-2021 with a focus on South Africa. Working through a well-known tutorial, I found two calculation errors: continent death totals were taken from a single country (Europe came out 87% too low), and vaccination rates went above 100% because the column counts doses, not people. The repo has the corrected queries plus five extra analyses.
 
+**[Power BI Data Modelling](https://github.com/Lindokuhle-Nqwala/powerbi-data-modelling)** (Power BI, Power Query, DAX)
+Turns a messy 23-sheet workbook into a star schema with six fact tables, a junk dimension, a role-playing dimension and row-level security. Built by following Data With Baraa's modelling project, then checked against the source: all 200 order lines and 526,643.91 in sales match. The README also lists six issues I found in the finished model.
+
 **[World Layoffs Data Cleaning](https://github.com/Lindokuhle-Nqwala/world-layoffs-sql-cleaning)** (SQL Server)
 Imports and cleans a Kaggle dataset of company layoffs. I moved Alex the Analyst's MySQL tutorial over to SQL Server, which meant importing the CSV as text and converting the types myself, then removing duplicates, standardising industries and countries, and dropping rows with no layoff data.
 
@@ -29,9 +32,9 @@ Next up: an analysis of South African matric results in Python, and a Power BI d
 
 ## Skills
 
-SQL (SQL Server, SQLite), Python (Flask, pytest), Excel, REST APIs, Git, HTML/CSS/JavaScript, Creatio, data validation and QA/QC
+SQL (SQL Server, SQLite), Power BI (Power Query, DAX, data modelling), Python (Flask, pytest), Excel, REST APIs, Git, HTML/CSS/JavaScript, Creatio, data validation and QA/QC
 
-Learning: pandas, Power BI, statistics in Python
+Learning: pandas, statistics in Python
 
 ## Education and certificates
 
